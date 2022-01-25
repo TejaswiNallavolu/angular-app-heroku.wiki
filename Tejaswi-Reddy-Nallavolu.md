@@ -1,5 +1,8 @@
 - 👋 Hi, I’m **Tejaswi Reddy Nallavolu.**
 
+## Monday, Jan 24, 2022:
+- I have learned about Auth0 and I've observed how to implement it in our app. 
+
 ## Friday, Jan 21, 2022:
 - I have created the group organization wiki page and a personal wiki page as well to discuss my work here.
 
