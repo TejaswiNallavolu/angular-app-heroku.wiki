@@ -1,8 +1,11 @@
 Hi there 👋   
 # Welcome to my page #
 I'm Priyanka Thambabathula  
+### Fri-Feb 4 2022:
+I completed Auth0 Test Drive - Accurate Peer Review
+I also created Milestone-Documentation Site
 ### Fri-Jan 28 2022:
-
+I have implemented Auth0 successfully using NodeJS code.
 ### Mon-Jan 24 2022:
 I am working on functionality development
 ### Fri-Jan 21 2022:
