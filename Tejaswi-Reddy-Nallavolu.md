@@ -1,8 +1,12 @@
 - 👋 Hi, I’m **Tejaswi Reddy Nallavolu.**
 
-## Friday, Jan 28, 2022:
+## Monday, Jan 31, 2022:
 - I have implemented Auth0 successfully using NodeJS code.
      https://auth0-node-teju.herokuapp.com/
+
+## Friday, Jan 28, 2022:
+- I have worked on Auth0 for implementation using NodeJS code. Here's the repo.
+   https://github.com/TejaswiNallavolu/auth0-node-login
 
 ## Monday, Jan 24, 2022:
 - I have learned about Auth0 and I've observed how to implement it in our app. 
