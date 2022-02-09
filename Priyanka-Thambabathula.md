@@ -1,6 +1,8 @@
 Hi there 👋   
 # Welcome to my page #
 I'm Priyanka Thambabathula  
+### Mon-feb7 2022:
+I added migrations to the backend-Class Reminder App
 ### Fri-Feb 4 2022:
 I completed Auth0 Test Drive - Accurate Peer Review   
 I also created Milestone-Documentation Site
