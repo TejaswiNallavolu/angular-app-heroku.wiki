@@ -1,6 +1,8 @@
 Hi there 👋   
 # Welcome to my page #
-I'm Priyanka Thambabathula  
+I'm Priyanka Thambabathula 
+### Fri-feb11 2022:
+Updated Readme for Backend repo [https://github.com/TejaswiNallavolu/BackEnd-ClassReminderApp/commits/main ](https://github.com/TejaswiNallavolu/BackEnd-ClassReminderApp/commits/main )
 ### Mon-feb7 2022:
 I added migrations to the backend-Class Reminder App      [https://github.com/TejaswiNallavolu/BackEnd-ClassReminderApp/commits/main](https://github.com/TejaswiNallavolu/BackEnd-ClassReminderApp/commits/main)
 ### Fri-Feb 4 2022:
