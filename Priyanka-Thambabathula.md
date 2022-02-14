@@ -1,6 +1,8 @@
 Hi there 👋   
 # Welcome to my page #
 I'm Priyanka Thambabathula 
+### Sun-feb13 2022:
+I and Tejaswi worked on a swagger and successfully completed by describing the restful API's
 ### Fri-feb11 2022:
 Updated Readme for Backend repo [https://github.com/TejaswiNallavolu/BackEnd-ClassReminderApp/commits/main ](https://github.com/TejaswiNallavolu/BackEnd-ClassReminderApp/commits/main )
 ### Mon-feb7 2022:
