@@ -1,8 +1,9 @@
 - 👋 Hi, I’m **Tejaswi Reddy Nallavolu.**
-
-##Monday, Feb 7, 2022:
+## Wednesday, Feb 9, 2022:
 - 
-##Friday, Feb 4, 2022:
+## Monday, Feb 7, 2022:
+- Working on Class-list api for performing CRUD operations.
+## Friday, Feb 4, 2022:
 - I worked on deploying a sample index.html code on the client-side i.e., on Github.
 
 ## Monday, Jan 31, 2022:
