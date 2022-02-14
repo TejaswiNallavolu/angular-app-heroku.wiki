@@ -1,6 +1,6 @@
 - 👋 Hi, I’m **Tejaswi Reddy Nallavolu.**
 ## Wednesday, Feb 9, 2022:
-- 
+- Adding css to the Class-list component.
 ## Monday, Feb 7, 2022:
 - Working on Class-list api for performing CRUD operations.
 ## Friday, Feb 4, 2022:
