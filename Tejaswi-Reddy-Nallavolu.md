@@ -1,5 +1,10 @@
 - 👋 Hi, I’m **Tejaswi Reddy Nallavolu.**
 
+##Monday, Feb 7, 2022:
+- 
+##Friday, Feb 4, 2022:
+- I worked on deploying a sample index.html code on the client-side i.e., on Github.
+
 ## Monday, Jan 31, 2022:
 - I have implemented Auth0 successfully using NodeJS code.
      https://auth0-node-teju.herokuapp.com/
