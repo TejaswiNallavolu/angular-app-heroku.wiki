@@ -1,6 +1,8 @@
 Hi there 👋   
 # Welcome to my page #
 I'm Priyanka Thambabathula 
+### Tues-feb15 2022:
+Hosted API in Somee      [Link](http://www.classreminderproj.somee.com/api/ClassList/getAllClassList)
 ### Sun-feb13 2022:
 I and Tejaswi worked on a swagger and successfully completed by describing the restful API's   
 I also updated the Startup.cs file
