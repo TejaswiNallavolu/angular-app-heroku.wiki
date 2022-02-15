@@ -1,4 +1,11 @@
 - 👋 Hi, I’m **Tejaswi Reddy Nallavolu.**
+## Monday, Feb 14, 2022:
+- Added a random class reminder to the home page.
+ here's the [commit link](https://github.com/TejaswiNallavolu/angular-app-heroku/commit/d2cda9f0167e318353c22b44e619bfff2412fa00)
+
+## Friday, Feb 11, 2022:
+- Worked on class-list component by creating two sample class details.
+
 ## Wednesday, Feb 9, 2022:
 - Adding css to the Class-list component.
 ## Monday, Feb 7, 2022:
