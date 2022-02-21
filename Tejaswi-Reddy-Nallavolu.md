@@ -1,4 +1,7 @@
 - 👋 Hi, I’m **Tejaswi Reddy Nallavolu.**
+
+## Monday, Feb 21, 2022:
+ - Fixing the issues in codacy. [Codacy issues](https://app.codacy.com/gh/TejaswiNallavolu/angular-app-heroku/issues)
 ## Monday, Feb 14, 2022:
 - Added a random class reminder to the home page.
  here's the [commit link](https://github.com/TejaswiNallavolu/angular-app-heroku/commit/d2cda9f0167e318353c22b44e619bfff2412fa00)
