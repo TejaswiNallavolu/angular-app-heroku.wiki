@@ -1,6 +1,8 @@
 Hi there 👋   
 # Welcome to my page #
 I'm Priyanka Thambabathula 
+### Wed-feb23 2022:
+Hosted our APP in Azure. here is the link  [Link](https://authprojecttest.azurewebsites.net/)
 ### Tues-feb15 2022:
 Hosted API in Somee      [Link](http://www.classreminderproj.somee.com/api/ClassList/getAllClassList)
 ### Sun-feb13 2022:
