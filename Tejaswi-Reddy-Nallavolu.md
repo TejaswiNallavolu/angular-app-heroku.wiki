@@ -1,7 +1,8 @@
 - 👋 Hi, I’m **Tejaswi Reddy Nallavolu.**
+## Monday. Feb 28, 2022:
+- Working on Github actions. Trying to fix the issues with Github actions.
 ## Friday, Feb 25, 2022:
 - I'm exploring the concepts of unit testing to implement in our app.
-
 ## Monday, Feb 21, 2022:
  - Fixing the issues in codacy. [Codacy issues](https://app.codacy.com/gh/TejaswiNallavolu/angular-app-heroku/issues)
 ## Monday, Feb 14, 2022:
