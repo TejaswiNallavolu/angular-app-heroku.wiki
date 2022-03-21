@@ -1,5 +1,15 @@
 - 👋 Hi, I’m **Tejaswi Reddy Nallavolu.**
-## Monday. Feb 28, 2022:
+## Wednesday, Mar 16, 2022:
+- Testing the Create, Read, Update, Delete functionalities.
+- Link to [Create class-list](https://authprojecttest.azurewebsites.net/class-list) 
+## Friday, Mar 4, 2022:
+- Working on CRUDL operations.
+ 
+## Wednesday, Mar 2, 2022: 
+- Deployed our app in azure.
+ [Deployed app](https://authprojecttest.azurewebsites.net/)
+
+## Monday, Feb 28, 2022:
 - Working on Github actions. Trying to fix the issues with Github actions.
 ## Friday, Feb 25, 2022:
 - I'm exploring the concepts of unit testing to implement in our app.
