@@ -1,4 +1,6 @@
 - 👋 Hi, I’m **Tejaswi Reddy Nallavolu.**
+## Tuesday, Mar 22, 2022:
+- Performed testing using [Sonarcloud Report](https://sonarcloud.io/project/overview?id=TejaswiNallavolu_angular-app-heroku)
 ## Monday, Mar 21, 2022:
 - Working on creating a yaml file in github actions.
 
