@@ -1,4 +1,10 @@
 - 👋 Hi, I’m **Tejaswi Reddy Nallavolu.**
+## Monday, Mar 21, 2022:
+- Working on creating a yaml file in github actions.
+
+## Friday, Mar 18, 2022:
+- Fixing the navigation issue in the login and register pages.
+- [commit link](https://github.com/TejaswiNallavolu/angular-app-heroku/commit/a758d6e87bf13c6096d0c0da784b7293b947efc5)
 ## Wednesday, Mar 16, 2022:
 - Testing the Create, Read, Update, Delete functionalities.
 - Link to [Create class-list](https://authprojecttest.azurewebsites.net/class-list) 
