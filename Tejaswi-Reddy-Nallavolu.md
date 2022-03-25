@@ -1,9 +1,13 @@
 - 👋 Hi, I’m **Tejaswi Reddy Nallavolu.**
+## Friday, Mar 25, 2022:
+- Added how to deploy angular app to heroku. [Documentation site](https://www.javaguides.net/2020/11/how-to-deploy-angular-application-to-heroku.html)
+## Wednesday, Mar 23, 2022:
+- Added API documentation link. [Swagger](https://app.swaggerhub.com/apis-docs/TejaswiNallavolu/auth-project/v1#/)
 
 ## Tuesday, Mar 22, 2022:
 - Performed testing using [Sonarcloud Report](https://sonarcloud.io/project/overview?id=TejaswiNallavolu_angular-app-heroku)
 - Added [Codacy](https://app.codacy.com/gh/TejaswiNallavolu/angular-app-heroku/dashboard?utm_source=github.com&utm_medium=referral&utm_content=TejaswiNallavolu/angular-app-heroku&utm_campaign=Badge_Grade) for Code quality.
-- Added API documentation link. [Swagger](https://app.swaggerhub.com/apis-docs/TejaswiNallavolu/auth-project/v1#/)
+
 
 ## Monday, Mar 21, 2022:
 - Working on creating a yaml file in github actions.
