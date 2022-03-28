@@ -2,12 +2,12 @@ Hi there 👋
 # Welcome to my page #
 I'm Priyanka Thambabathula
 ### Sat-Mar 26, 2022:
-Added how to deploy angular app to heroku. 
+Added how to deploy angular app to Heroku to backend readme.
 ### Wed-Mar 23, 2022:
-Added API documentation link. 
+Added API documentation link to backend readme.
 ### Tues-Mar 22, 2022:
 Performed testing using Sonarcloud Report
-Added Codacy for Code quality.
+Added Codacy for Code quality to backend readme.
 ### Tues-mar14 2022:
 I have worked on some changes in the code. 
 ### Sat-feb26 2022:
@@ -25,7 +25,7 @@ Updated Readme for Backend repo [https://github.com/TejaswiNallavolu/BackEnd-Cla
 I added migrations to the backend-Class Reminder App      [https://github.com/TejaswiNallavolu/BackEnd-ClassReminderApp/commits/main](https://github.com/TejaswiNallavolu/BackEnd-ClassReminderApp/commits/main)
 ### Fri-Feb 4 2022:
 I completed Auth0 Test Drive - Accurate Peer Review   
-I also created Milestone-Documentation Site
+I also created Milestone Documentation Site
 ### Fri-Jan 28 2022:
 I have implemented Auth0 successfully using NodeJS code.  [https://github.com/Priyanka1818/auth0-node-login](https://github.com/Priyanka1818/auth0-node-login)
 ### Mon-Jan 24 2022:
