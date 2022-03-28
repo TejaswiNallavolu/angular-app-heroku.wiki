@@ -2,9 +2,9 @@ Hi there 👋
 # Welcome to my page #
 I'm Priyanka Thambabathula
 ### Sat-Mar 26, 2022:
-Added how to deploy angular app to heroku. Documentation site
+Added how to deploy angular app to heroku. 
 ### Wed-Mar 23, 2022:
-Added API documentation link. Swagger
+Added API documentation link. 
 ### Tues-Mar 22, 2022:
 Performed testing using Sonarcloud Report
 Added Codacy for Code quality.
