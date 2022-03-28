@@ -1,4 +1,6 @@
 - 👋 Hi, I’m **Tejaswi Reddy Nallavolu.**
+## Monday, Mar 28, 2022:
+- Performed github actions successfully for prettier. [Prettier](https://github.com/TejaswiNallavolu/angular-app-heroku/actions/runs/2053886367)
 ## Friday, Mar 25, 2022:
 - Added how to deploy angular app to heroku. [Documentation site](https://www.javaguides.net/2020/11/how-to-deploy-angular-application-to-heroku.html)
 ## Wednesday, Mar 23, 2022:
