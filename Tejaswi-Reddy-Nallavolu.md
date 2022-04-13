@@ -1,11 +1,17 @@
 - 👋 Hi, I’m **Tejaswi Reddy Nallavolu.**
+## Monday, Apr 11, 2022:
+- I'm working on the PowerPoint for the project's final presentation.
+## Friday, Apr 8, 2022:
+- Working on documentation for the final submission of the project.
+## Wednesday, Apr 6, 2022:
+-I'm working on testing the functionality of the login and register components.
 ## Wednesday, Mar 30, 2022:
-- I have created a github-login component.
-- Added links to swagger, issues, wiki, test report in the footer.
+- I have created a GitHub-login component.
+- Added links to swagger, issues, wiki, and test report in the footer.
 ## Monday, Mar 28, 2022:
-- Performed github actions successfully for prettier. [Prettier](https://github.com/TejaswiNallavolu/angular-app-heroku/actions/runs/2053886367)
+- Performed GitHub actions successfully for prettier. [Prettier](https://github.com/TejaswiNallavolu/angular-app-heroku/actions/runs/2053886367)
 ## Friday, Mar 25, 2022:
-- Added how to deploy angular app to heroku. [Documentation site](https://www.javaguides.net/2020/11/how-to-deploy-angular-application-to-heroku.html)
+- Added how to deploy the angular app to Heroku. [Documentation site](https://www.javaguides.net/2020/11/how-to-deploy-angular-application-to-heroku.html)
 ## Wednesday, Mar 23, 2022:
 - Added API documentation link. [Swagger](https://app.swaggerhub.com/apis-docs/TejaswiNallavolu/auth-project/v1#/)
 
@@ -15,7 +21,7 @@
 
 
 ## Monday, Mar 21, 2022:
-- Working on creating a yaml file in github actions.
+- I'm Working on creating a YAML file in Github actions.
 
 ## Friday, Mar 18, 2022:
 - Fixing the navigation issue in the login and register pages.
