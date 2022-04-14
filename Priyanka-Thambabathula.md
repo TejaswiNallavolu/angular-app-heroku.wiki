@@ -1,6 +1,10 @@
 Hi there 👋   
 # Welcome to my page #
 I'm Priyanka Thambabathula
+### Mon-Apr 11, 2022:
+I'm working on presentation
+### Fri-Apr 8, 2022:
+I'm working on documentation 
 ### Sat-Mar 26, 2022:
 Added how to deploy angular app to Heroku to backend readme.
 ### Wed-Mar 23, 2022:
