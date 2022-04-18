@@ -1,4 +1,9 @@
 - 👋 Hi, I’m **Tejaswi Reddy Nallavolu.**
+## Monday, Apr 18, 2022:
+- Student membership plan is used up. So, the services for Azure have been stopped. 
+- May be limited users who can register and use the app. Since the student membership offers only $100
+## Friday, Apr 15, 2022:
+- We have presented our final project and showed the working app in the class.
 ## Monday, Apr 11, 2022:
 - I'm working on the PowerPoint for the project's final presentation.
 ## Friday, Apr 8, 2022:
